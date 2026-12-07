@@ -1,6 +1,7 @@
 # Giving meaning to a VAE's latent space with labels
 
 Code for the Qiita article "Giving meaning to a VAE's latent space with labels: four representative papers on semi-supervised and conditional VAEs" (in Japanese).
+https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80
 
 On fictional data, the script runs the following experiments:
 
