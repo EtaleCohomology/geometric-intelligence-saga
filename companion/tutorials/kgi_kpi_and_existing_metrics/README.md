@@ -3,6 +3,7 @@
 # Speedometer and terrain: reading business intelligence from the map alongside existing metrics (Invitation to Geometric Intelligence, Part 5)
 
 Code for Part 5 of the Qiita series "Invitation to Geometric Intelligence" (in Japanese).
+https://qiita.com/etale_cohomology/items/e87dd4a2653b36375e5d
 
 On fictional data, existing metrics (VaR, expected shortfall, KRI) are read side by side with business intelligence obtained from the map (distance to the cliff). The map is a differentiable manifold built from socioeconomic data.
 
