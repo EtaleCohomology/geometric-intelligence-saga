@@ -13,7 +13,9 @@ These tutorials are not substitutes for Volumes 1 and 2. They prepare readers to
 ## Contents
 
 For first-time readers, we recommend the following order: 
-`vae_to_socioeconomic_map/` → `reading_current_position_shape/` → `gi_theory_introduction_JA.pdf` → `gi_metrics_and_manifolds_overview_JA.pdf` → `gi_practice_materials/` → `deciding_how_to_move/` → `building_map_from_real_data/` → `kgi_kpi_and_existing_metrics/` → `labels_give_meaning_to_vae/` → `expert_coordinates_and_data_map/` → `fisher_metric_on_expert_coordinates/`
+`vae_to_socioeconomic_map/` → `reading_current_position_shape/` → `gi_theory_introduction_JA.pdf` → `gi_metrics_and_manifolds_overview_JA.pdf` → `gi_practice_materials/` → `deciding_how_to_move/` → `building_map_from_real_data/` → `kgi_kpi_and_existing_metrics/` → `labels_give_meaning_to_vae/` → `expert_coordinates_and_data_map/` → `fisher_metric_on_expert_coordinates/` → `beta_vae_naming_axes/` → `strategic_manifold_math_checks/`
+
+For an overview of the surrounding research field, see `geometric_data_science_structure/`.
 
 ### `vae_to_socioeconomic_map/`
 
@@ -123,7 +125,7 @@ Japanese only (for now). See the README in the folder for details of each docume
 
 *Giving meaning to a VAE's latent space with labels: four representative papers on semi-supervised and conditional VAEs.*
 
-Code for a Qiita article (to be published soon). It covers:
+Code for a Qiita article (published: https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80 ). It covers:
 
 - Why the axes of a latent space learned without labels usually have no meaning (Locatello et al., 2019)
 - Representative papers that give meaning to the axes with a few labels (semi-supervised VAE, latent constraints, conditional subspace VAE, VAE for regression), and semantic directions
@@ -161,6 +163,50 @@ Code for a Qiita article (published November 16, 2026: https://qiita.com/etale_c
 Japanese only (for now). With code.
 
 PDF of the article (Japanese, 99 pages): [fisher_metric_on_expert_coordinates_JA.pdf](./fisher_metric_on_expert_coordinates/fisher_metric_on_expert_coordinates_JA.pdf)
+
+### `beta_vae_naming_axes/`
+
+*Does a larger β give meaning to the axes of a latent space? — an experiment in naming the axes of a β-VAE with human words, using only a few labels.*
+
+Code for a Qiita article (published: https://qiita.com/etale_cohomology/items/25f9846dc25c76934cf1 ). It covers:
+
+- Varying β without labels and comparing informativeness and axis alignment
+- Naming the axes of a β-VAE afterwards with 20 labels, and building the labels into training (semi-supervised)
+- What happens when human labels do not coincide with the factors that generated the data
+- β versus reconstruction error, the number of active latent dimensions, and the minimum singular value of the decoder Jacobian (the ruler on the latent space)
+- Python code (JAX) that checks these ideas on fictional data
+
+Japanese only (for now). With code.
+
+PDF of the article (Japanese, 22 pages): [beta_vae_naming_axes_JA.pdf](./beta_vae_naming_axes/beta_vae_naming_axes_JA.pdf)
+
+### `strategic_manifold_math_checks/`
+
+*Can Gluzman's Strategic Manifold be called a mathematical manifold? — checking the formulas and numbers of twelve of his preprints with the tools of the business-environment manifold.*
+
+Code for a Qiita article (to be published soon). It covers:
+
+- The range of the exponential factor e^(1−K) in the stability index, and how the index responds to K
+- Recomputing values from Gluzman's preprints with their own formulas
+- Integer rank versus singular values and effective rank, and the normalization of the shared-reality index ρ
+- Two uses of the same Jacobian (stability of an equilibrium, and a ruler JᵀJ)
+- Python code (JAX)
+
+Japanese only (for now). With code.
+
+### `geometric_data_science_structure/`
+
+*The structure of Geometric Data Science: nine domains, their interactions, and open problems.*
+
+PDF of a Qiita article (published: https://qiita.com/etale_cohomology/items/d6c0d9b38e05ba1251d8 ). It covers:
+
+- Nine research domains of Geometric Data Science, organized under four viewpoints (spatial structure, symmetry, relational structure, learning dynamics)
+- A short code example for each domain
+- A map of the interactions between domains, and the open problems of each domain
+
+Japanese only (for now). Approximately 25 pages. Useful as an overview of the research field around GI theory.
+
+PDF of the article (Japanese, 25 pages): [geometric_data_science_structure_JA.pdf](./geometric_data_science_structure/geometric_data_science_structure_JA.pdf)
 
 ## Licence
 

@@ -14,7 +14,9 @@
 ## 収録内容
 
 はじめて読む方は、次の順番をお勧めします：
-vae_to_socioeconomic_map/ → reading_current_position_shape/ → gi_theory_introduction_JA.pdf → gi_metrics_and_manifolds_overview_JA.pdf → gi_practice_materials/ → deciding_how_to_move/ → building_map_from_real_data/ → kgi_kpi_and_existing_metrics/ → labels_give_meaning_to_vae/ → expert_coordinates_and_data_map/ → fisher_metric_on_expert_coordinates/
+vae_to_socioeconomic_map/ → reading_current_position_shape/ → gi_theory_introduction_JA.pdf → gi_metrics_and_manifolds_overview_JA.pdf → gi_practice_materials/ → deciding_how_to_move/ → building_map_from_real_data/ → kgi_kpi_and_existing_metrics/ → labels_give_meaning_to_vae/ → expert_coordinates_and_data_map/ → fisher_metric_on_expert_coordinates/ → beta_vae_naming_axes/ → strategic_manifold_math_checks/
+
+周辺の研究分野の全体像は、geometric_data_science_structure/ を参照。
 
 ### `vae_to_socioeconomic_map/`
 
@@ -134,7 +136,7 @@ Qiitaの連載「Geometric Intelligence論への招待」の第5回の記事の�
 
 **ラベルで VAE の潜在空間に意味を与える ── 半教師つき・条件つき VAE の代表的な4本の論文**
 
-Qiitaの記事（近日公開）のコード。
+Qiitaの記事（公開済み。https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80 ）のコード。
 
 以下を扱う:
 
@@ -178,6 +180,56 @@ Qiitaの記事（2026年11月16日公開。https://qiita.com/etale_cohomology/it
 日本語のみ（現時点）。コード付き。
 
 記事のPDF（日本語、99ページ）：[fisher_metric_on_expert_coordinates_JA.pdf](./fisher_metric_on_expert_coordinates/fisher_metric_on_expert_coordinates_JA.pdf)
+
+### `beta_vae_naming_axes/`
+
+**β を大きくすると、潜在空間の軸に意味は宿るのか？ ── 少しのラベルで β-VAE の軸に人間の言葉の名前を付ける実験**
+
+Qiitaの記事（公開済み。https://qiita.com/etale_cohomology/items/25f9846dc25c76934cf1 ）のコード。
+
+以下を扱う:
+
+- ラベルを使わずに β を変えたときの、情報量と軸の並びの比較
+- 20個のラベルで、β-VAE の軸に後から名前を付ける方法と、ラベルを学習に入れる方法（半教師つき）
+- 人間のラベルが、データを生んだ要因と一致しないとき
+- β と、再構成の誤差、使われる軸の数、デコーダのヤコビ行列の最小特異値（潜在空間の定規）の関係
+- 架空のデータで確かめるPythonのコード（JAX）
+
+日本語のみ（現時点）。コード付き。
+
+記事のPDF（日本語、22ページ）：[beta_vae_naming_axes_JA.pdf](./beta_vae_naming_axes/beta_vae_naming_axes_JA.pdf)
+
+### `strategic_manifold_math_checks/`
+
+**【GI理論】Gluzman氏の Strategic Manifold は、数学の多様体と言えるか？ ── 経営環境多様体の道具で、論考12本の式と数値を確かめる**
+
+Qiitaの記事（近日公開）のコード。
+
+以下を扱う:
+
+- 安定性の式の指数の項 e^(1−K) の幅と、式の K への反応
+- Gluzman 氏の論考の値を、論考の式で計算し直す方法
+- 整数の階数と、特異値・実効的な階数。共有された現実の指標 ρ の正規化
+- 同じヤコビ行列の2つの使い方（平衡点の安定性と、定規 JᵀJ）
+- Pythonのコード（JAX）
+
+日本語のみ（現時点）。コード付き。
+
+### `geometric_data_science_structure/`
+
+**Geometric Data Science の構造論 ─ 9 領域・相互作用・未解決問題**
+
+Qiitaの記事（公開済み。https://qiita.com/etale_cohomology/items/d6c0d9b38e05ba1251d8 ）のPDF。
+
+以下を扱う:
+
+- Geometric Data Science の9つの研究領域を、4つの観点（空間構造、対称性、関係構造、学習力学）で分けたもの
+- 領域ごとの短いコード例
+- 領域どうしの相互作用の図と、領域ごとの未解決問題
+
+日本語のみ（現時点）。約25ページ。GI理論の周りの研究分野の全体像を知る資料として使える。
+
+記事のPDF（日本語、25ページ）：[geometric_data_science_structure_JA.pdf](./geometric_data_science_structure/geometric_data_science_structure_JA.pdf)
 
 ## ライセンス
 
