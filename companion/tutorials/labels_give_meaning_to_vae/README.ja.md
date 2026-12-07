@@ -12,6 +12,7 @@
 
 ```
 labels_give_meaning_to_vae/
+├── README.md
 ├── README.ja.md
 ├── code/
 │   ├── gi_few_labels_jax.py
