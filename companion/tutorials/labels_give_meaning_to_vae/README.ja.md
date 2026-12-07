@@ -1,7 +1,28 @@
 # ラベルで VAE の潜在空間に意味を与える
 
-Qiita の記事「ラベルで VAE の潜在空間に意味を与える ── 半教師つき・条件つき VAE の代表的な4本の論文」のコードです。
-https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80
+## Qiita の記事（PDF 版）
+
+このコードを解説した Qiita の記事をPDF にして、このフォルダの `Qiita_article` に置いています。
+記事の本文と図を、Qiita を開かずに読めます。
+
+- Qiita の記事：[ラベルで VAE の潜在空間に意味を与える ── 半教師つき・条件つき VAE の代表的な4本の論文](https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80)
+- PDF 版：[Qiita_article/labels_give_meaning_to_vae_qiita.pdf](Qiita_article/labels_give_meaning_to_vae_qiita.pdf)（A4、21ページ）
+
+### フォルダの構成
+
+```
+labels_give_meaning_to_vae/
+├── README.ja.md
+├── code/
+│   ├── gi_few_labels_jax.py
+│   └── requirements.txt
+└── Qiita_article/
+    └── labels_give_meaning_to_vae_qiita.pdf
+```
+
+## コードと実験
+
+記事のコードを、`code` フォルダに格納しています。
 
 架空のデータで、次の実験を行います。
 
