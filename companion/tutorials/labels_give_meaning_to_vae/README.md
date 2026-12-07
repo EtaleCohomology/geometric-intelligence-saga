@@ -1,22 +1,41 @@
-# Giving meaning to a VAE's latent space with labels
+# Giving Meaning to the Latent Space of a VAE with Labels
 
-Code for the Qiita article "Giving meaning to a VAE's latent space with labels: four representative papers on semi-supervised and conditional VAEs" (in Japanese).
-https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80
+## Qiita article (PDF version)
 
-On fictional data, the script runs the following experiments:
+The Qiita article that explains this code is available as a PDF in the `Qiita_article` folder of this directory, so you can read the full text and figures without opening Qiita. The article is written in Japanese.
 
-- `labels`: vary the number of labeled examples (0, 20, 200) and compare informativeness (R² of each factor from the whole latent space) with alignment (R² of each factor from its own axis)
-- `compare`: with the same 20 labels, compare joint training with post-hoc conditioning (a linear semantic direction), over 5 random seeds
-- `manipulate`: move along an axis or a semantic direction and check, with an oracle reader of the true factors, whether only the targeted factor changes
-- `correlated`: train on data with correlated factors and evaluate on data with independent factors
+- Qiita article: [ラベルで VAE の潜在空間に意味を与える ── 半教師つき・条件つき VAE の代表的な4本の論文](https://qiita.com/etale_cohomology/items/9ed6f64695c65ccfcc80) (Giving meaning to the latent space of a VAE with labels: four representative papers on semi-supervised and conditional VAEs)
+- PDF version: [Qiita_article/labels_give_meaning_to_vae_qiita.pdf](Qiita_article/labels_give_meaning_to_vae_qiita.pdf) (A4, 21 pages)
+
+### Folder structure
+
+```
+labels_give_meaning_to_vae/
+├── README.md
+├── README.ja.md
+├── code/
+│   ├── gi_few_labels_jax.py
+│   └── requirements.txt
+└── Qiita_article/
+    └── labels_give_meaning_to_vae_qiita.pdf
+```
+
+This folder also contains the code used in the article.
+
+Using synthetic data, the code runs the following experiments:
+
+- `labels`: varies the number of labels (0, 20 and 200) and compares the information (how well the whole latent space explains the factors) with the alignment (how well each axis explains a factor)
+- `compare`: with the same 20 labels, compares learning jointly with conditioning afterwards (semantic directions), over five random seeds
+- `manipulate`: moves an axis or a semantic direction and checks, with a reader of the true factors, whether only the intended factor changes
+- `correlated`: trains on data in which the factors are correlated, and tests on data in which they are not
 
 ## How to run
 
     pip install -r code/requirements.txt
-    python code/gi_few_labels_jax.py            # all experiments (a few minutes on CPU)
+    python code/gi_few_labels_jax.py            # all experiments (a few minutes on a CPU)
     python code/gi_few_labels_jax.py compare    # a single experiment
 
-All numbers are fictional. This is teaching material for illustrating the ideas.
+All numbers are synthetic. This is teaching material for understanding the ideas.
 
 ## Author
 
