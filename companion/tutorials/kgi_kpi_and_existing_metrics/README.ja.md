@@ -3,6 +3,7 @@
 # 速度計と地形 ── 地図から得た経営インテリジェンスと、既存の指標を並べて読む（Geometric Intelligence論への招待 第5回）
 
 Qiita の連載「Geometric Intelligence論への招待」第5回のコードです。
+https://qiita.com/etale_cohomology/items/e87dd4a2653b36375e5d
 
 地図とは、社会経済のデータから構築した可微分多様体です。架空のデータで、既存の指標（VaR、期待ショートフォール、KRI）と、地図から得た経営インテリジェンス（崖までの近さ）を並べて読みます。
 
