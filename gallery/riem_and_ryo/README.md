@@ -4,7 +4,9 @@ GI ケーススタディ・ストーリーに登場する、リーム・スト�
 
 - 画像は、すべて Google Gemini により、Étale Cohomology の指示のもとで生成した、架空の人物のイラストです（[../IMAGE_CREDITS.md](../IMAGE_CREDITS.md)）。実在の人物とは関係ありません
 - 画像のファイルからは、メタデータ（Exif と C2PA）を削除しています
-- 画像は `images/gallery-only/` にあります。クリックすると、元の大きさで開きます
+- 画像は、次の2つのフォルダにあります。画像をクリックすると、元の大きさで開きます
+  - [`images/gallery-only/`](images/gallery-only/README.md)：肖像、高尾山、ロンドン、本社への訪問、南極の運用室、家の夜（このページに表を載せています）
+  - [`images/gallery-only-2/`](images/gallery-only-2/README.md)：テムズ川とタワーブリッジが見える部屋で過ごす、パジャマ姿の夜（居間、テラス、寝室の25枚）
 
 ## 肖像
 
@@ -84,6 +86,17 @@ GI ケーススタディ・ストーリーに登場する、リーム・スト�
   </tr>
   <tr>
     <td align="center" width="50%"><a href="images/gallery-only/home-night-5-bedroom-moonlight.jpg"><img src="images/gallery-only/home-night-5-bedroom-moonlight.jpg" alt="寝室の月明かり" width="400"></a><br><sub>寝室の月明かり</sub></td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+## パジャマの夜（gallery-only-2）
+
+テムズ川とタワーブリッジが見える部屋で過ごす、パジャマ姿の夜の画像は、別のページにあります。居間、テラスの夜景、寝室のワインの3つに分けて、25枚を載せています。
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="images/gallery-only-2/README.md"><img src="images/gallery-only-2/RH-G28_Pajamas_Tower_Bridge_Night.jpg" alt="タワーブリッジの見える窓辺のソファで" width="400"></a><br><sub>gallery-only-2 のページを開く</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
