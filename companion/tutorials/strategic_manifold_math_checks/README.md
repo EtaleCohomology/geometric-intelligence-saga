@@ -1,3 +1,5 @@
+[English](./README.md) | [日本語](./README.ja.md)
+
 # Checking the Strategic Manifold as a mathematical manifold (GI theory)
 
 Code for the Qiita article on whether Gluzman's Strategic Manifold can be called a mathematical manifold, checking the formulas and numbers of twelve of his preprints with the tools of the business-environment manifold (in Japanese): https://qiita.com/etale_cohomology/items/8aacdc88da220b502ab9
@@ -8,6 +10,10 @@ The script runs four experiments:
 - `recheck`: recompute values from Gluzman's preprints with their own formulas (Gaia, the Venezuela preprint, the direction of h, the Hannibal-type approximation)
 - `rank_vs_sv`: with noise, the integer rank jumps to full rank at once, while the effective rank changes gradually; normalization of the shared-reality index ρ
 - `two_uses`: two uses of the same Jacobian (stability of an equilibrium, and a ruler JᵀJ)
+
+## Material
+
+📄 [strategic_manifold_math_checks_JA.pdf](./strategic_manifold_math_checks_JA.pdf) (Japanese, 59 pages). A PDF version, with images, of the Qiita article "Can Gluzman's Strategic Manifold be called a mathematical manifold? — checking the formulas and numbers of twelve of his preprints with the tools of the business-environment manifold". The article is at https://qiita.com/etale_cohomology/items/8aacdc88da220b502ab9 .
 
 ## How to run
 
