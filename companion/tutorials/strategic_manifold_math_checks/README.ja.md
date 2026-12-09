@@ -1,6 +1,6 @@
 # Strategic Manifold を、数学の多様体として確かめる（GI理論）
 
-Qiita の記事「【GI理論】Gluzman氏の Strategic Manifold は、数学の多様体と言えるか？ ── 経営環境多様体の道具で、論考12本の式と数値を確かめる」のコードです。
+Qiita の記事「Gluzman氏の Strategic Manifold は、数学の多様体と言えるか？ ── 経営環境多様体の道具で、論考12本の式と数値を確かめる」（https://qiita.com/etale_cohomology/items/8aacdc88da220b502ab9 ）のコードです。
 
 次の4つの実験を行います。
 

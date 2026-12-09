@@ -184,7 +184,7 @@ PDF of the article (Japanese, 22 pages): [beta_vae_naming_axes_JA.pdf](./beta_va
 
 *Can Gluzman's Strategic Manifold be called a mathematical manifold? — checking the formulas and numbers of twelve of his preprints with the tools of the business-environment manifold.*
 
-Code for a Qiita article (to be published soon). It covers:
+Code for a Qiita article (published: https://qiita.com/etale_cohomology/items/8aacdc88da220b502ab9 ). It covers:
 
 - The range of the exponential factor e^(1−K) in the stability index, and how the index responds to K
 - Recomputing values from Gluzman's preprints with their own formulas

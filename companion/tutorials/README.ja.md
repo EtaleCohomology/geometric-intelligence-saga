@@ -201,9 +201,9 @@ Qiitaの記事（公開済み。https://qiita.com/etale_cohomology/items/25f9846
 
 ### `strategic_manifold_math_checks/`
 
-**【GI理論】Gluzman氏の Strategic Manifold は、数学の多様体と言えるか？ ── 経営環境多様体の道具で、論考12本の式と数値を確かめる**
+**Gluzman氏の Strategic Manifold は、数学の多様体と言えるか？ ── 経営環境多様体の道具で、論考12本の式と数値を確かめる**
 
-Qiitaの記事（近日公開）のコード。
+Qiitaの記事（公開済み。https://qiita.com/etale_cohomology/items/8aacdc88da220b502ab9 ）のコード。
 
 以下を扱う:
 

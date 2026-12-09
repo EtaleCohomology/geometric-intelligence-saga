@@ -1,6 +1,6 @@
 # Checking the Strategic Manifold as a mathematical manifold (GI theory)
 
-Code for the Qiita article on whether Gluzman's Strategic Manifold can be called a mathematical manifold, checking the formulas and numbers of twelve of his preprints with the tools of the business-environment manifold (in Japanese).
+Code for the Qiita article on whether Gluzman's Strategic Manifold can be called a mathematical manifold, checking the formulas and numbers of twelve of his preprints with the tools of the business-environment manifold (in Japanese): https://qiita.com/etale_cohomology/items/8aacdc88da220b502ab9
 
 The script runs four experiments:
 
