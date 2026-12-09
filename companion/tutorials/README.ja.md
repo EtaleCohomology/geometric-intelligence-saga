@@ -215,6 +215,8 @@ Qiitaの記事（公開済み。https://qiita.com/etale_cohomology/items/8aacdc8
 
 日本語のみ（現時点）。コード付き。
 
+記事のPDF（日本語、59ページ）：[strategic_manifold_math_checks_JA.pdf](./strategic_manifold_math_checks/strategic_manifold_math_checks_JA.pdf)
+
 ### `geometric_data_science_structure/`
 
 **Geometric Data Science の構造論 ─ 9 領域・相互作用・未解決問題**

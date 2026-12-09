@@ -194,6 +194,8 @@ Code for a Qiita article (published: https://qiita.com/etale_cohomology/items/8a
 
 Japanese only (for now). With code.
 
+PDF of the article (Japanese, 59 pages): [strategic_manifold_math_checks_JA.pdf](./strategic_manifold_math_checks/strategic_manifold_math_checks_JA.pdf)
+
 ### `geometric_data_science_structure/`
 
 *The structure of Geometric Data Science: nine domains, their interactions, and open problems.*
