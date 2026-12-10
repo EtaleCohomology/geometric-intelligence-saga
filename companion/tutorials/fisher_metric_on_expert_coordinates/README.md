@@ -17,7 +17,7 @@ On fictional data, the script runs four experiments:
 
 The characters and scenes in the dialogue sections of the article are fiction written by the author.
 
-📄 [fisher_metric_on_expert_coordinates_JA_Dec10_update.pdf](./fisher_metric_on_expert_coordinates_JA_Dec10_update.pdf) (Japanese, 106 pages). Updated version, with images, of the article as of December 10, 2026.
+📄 [fisher_metric_on_expert_coordinates_JA_Dec10_update.pdf](./FISHER~1.PDF) (Japanese, 106 pages). Updated version, with images, of the article as of December 10, 2026.
 
 ## How to run
 
