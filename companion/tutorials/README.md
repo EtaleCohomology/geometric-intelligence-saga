@@ -138,12 +138,14 @@ Japanese only (for now). With code.
 
 *GI theory side story: connecting expert coordinates and the data map — bringing Gluzman's Strategic Manifold into Geometric Intelligence.*
 
-Code for a Qiita article (to be published soon). It covers:
+Code for a Qiita article (published December 10, 2026: https://qiita.com/etale_cohomology/items/6f67607e5dd66ffcb326 ). It covers:
 
 - Two methods for connecting coordinates whose meaning is defined by human experts (the four axes of Gluzman's Strategic Manifold) to a data map built with a VAE
 - The pullback metric (ruler) on expert coordinates, the minimum singular value, geodesics and curvature
 - Why to start with a linear map when there are few cases, keeping a per-case residual (Method 2+), and verbal levels of expert coordinates
 - Handling the corners of the cube (how the apparent metric depends on the chart used)
+- How the meaning of Gluzman's four axes changes from field to field, and a survey of prior and follow-up research
+- Steps for bringing Gluzman's discussion of stability and instability into GI theory, and computing the distance to the boundary between states
 - Python code (JAX) that checks these ideas on fictional data
 
 Japanese only (for now). With code.
