@@ -165,6 +165,8 @@ Qiitaの記事（2026年12月10日公開。https://qiita.com/etale_cohomology/it
 
 日本語のみ（現時点）。コード付き。
 
+記事のPDF（日本語、71ページ）：[expert_coordinates_and_data_map_JA.pdf](./expert_coordinates_and_data_map/expert_coordinates_and_data_map_JA.pdf)
+
 ### `fisher_metric_on_expert_coordinates/`
 
 **【GI理論 番外編】Gluzman氏の定規（計量）のないStrategic Manifoldは、GI理論の経営環境多様体に組み込めるか？ ── フィッシャー計量で人間の専門家の座標を測る**
