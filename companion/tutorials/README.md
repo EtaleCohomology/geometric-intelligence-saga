@@ -150,6 +150,8 @@ Code for a Qiita article (published December 10, 2026: https://qiita.com/etale_c
 
 Japanese only (for now). With code.
 
+PDF of the article (Japanese, 71 pages): [expert_coordinates_and_data_map_JA.pdf](./expert_coordinates_and_data_map/expert_coordinates_and_data_map_JA.pdf)
+
 ### `fisher_metric_on_expert_coordinates/`
 
 *GI theory side story: can Gluzman's Strategic Manifold, which has no ruler (metric), be embedded into the business-environment manifold of GI theory? — measuring human experts' coordinates with the Fisher metric.*
