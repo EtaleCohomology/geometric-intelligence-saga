@@ -17,6 +17,8 @@ Qiita の記事「【GI理論 番外編】Gluzman氏の定規（計量）のな�
 
 記事の中の対話篇に登場する人物と場面は、本稿執筆者が書いたフィクションです。
 
+📄 [fisher_metric_on_expert_coordinates_JA_Dec10_update.pdf](./FISHER~1.PDF)（日本語、106ページ。2026年12月10日の時点の記事を、画像を入れてPDFにした更新版）
+
 ## 実行方法
 
     pip install -r code/requirements.txt
