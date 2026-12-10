@@ -18,6 +18,12 @@ Two methods are checked on fictional data.
 | `curvature` | Gaussian curvature on a 2D slice of the expert coordinates, and the stability of its sign |
 | `gluzman` | Compare Gluzman's three-phase path with a geodesic under the data metric (fictional numbers; no conclusion about real strategy) |
 
+## Material
+
+📄 [expert_coordinates_and_data_map_JA.pdf](./expert_coordinates_and_data_map_JA.pdf) (Japanese, 71 pages). A PDF version, with images, of the Qiita article "GI theory side story: connecting expert coordinates and the data map — bringing Gluzman's Strategic Manifold into Geometric Intelligence". The article is at https://qiita.com/etale_cohomology/items/6f67607e5dd66ffcb326 .
+
+The characters and scenes in the story sections of the article are fiction written by the author.
+
 ## How to run
 
     pip install -r code/requirements.txt
