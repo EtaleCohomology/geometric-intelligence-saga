@@ -20,6 +20,12 @@ https://qiita.com/etale_cohomology/items/6f67607e5dd66ffcb326
 | `curvature` | 専門家の座標の2次元の切り口のガウス曲率と、その符号の安定 |
 | `gluzman` | Gluzman 氏の3つの段階の道筋を、データの定規で測地線と比べる（数値は架空。実在の戦略についての結論ではない） |
 
+## 資料
+
+📄 [expert_coordinates_and_data_map_JA.pdf](./expert_coordinates_and_data_map_JA.pdf)（日本語、71ページ。Qiitaの記事「【GI理論 番外編】専門家の座標と、データの地図をつなぐ ── Gluzman 氏の戦略多様体を、ジオメトリック・インテリジェンスに取り込む」を、画像を入れてPDFにしたもの。記事は https://qiita.com/etale_cohomology/items/6f67607e5dd66ffcb326 ）
+
+記事の中の物語に登場する人物と場面は、本稿執筆者が書いたフィクションです。
+
 ## 実行方法
 
     pip install -r code/requirements.txt
