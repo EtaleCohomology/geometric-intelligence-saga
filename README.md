@@ -1,29 +1,78 @@
-# geometric-intelligence-saga
+# 政府編 — Eight Eyes の接続
 
-Etale Cohomology's Geometric Intelligence theory — theoretical works, papers, and case study novels applying topology and differential geometry, manifold theory, control theory on manifolds, sheaf theory, noncommutative geometry, spectral geometry, and AI theory and models to enterprise and policy decision-making.
+**── 『Eight Eyes の多様体』の続編**
 
-Etale Cohomology による Geometric Intelligence（GI）理論のリポジトリです。位相・微分幾何学、多様体論、多様体上の制御理論、層の理論、非可換幾何学、スペクトル幾何学、AI理論・AIモデルを、企業と政策の意思決定に応用するための理論書、論文、ケーススタディ・ノベルを収めています。
+ジオメトリック・インテリジェンス ケーススタディ・ノベル
 
-## Directory guide / フォルダの案内
+## あらすじ
 
-| Folder | English | 日本語 |
-|---|---|---|
-| [`theory/`](theory) | The theoretical treatises on GI (Volumes 1 and 2). Start here for the mathematical foundations. | GI 理論の理論書（第1巻・第2巻）。数学の土台は、ここから |
-| [`companion/`](companion) | Companion volumes and tutorials: practical guidance for applying the theory in one's own work. | 手引書とチュートリアル。理論を実務で使うための案内 |
-| [`papers/`](papers) | Applied papers bringing GI theory to bear on particular fields of the social sciences and the humanities. | GI 理論を、社会科学と人文学の分野に当てはめた論文 |
-| [`research/`](research) | Research notes and work in progress toward Volume 3. Not part of the established theory. | 第3巻に向けた研究ノート（進行中。確立した理論の一部ではない） |
-| [`case-studies/`](case-studies) | Case study novels in which a fictional consulting firm applies GI theory to companies and governments. The stories are fiction; the mathematics and AI techniques are real. | ケーススタディ・ノベル。架空のコンサルティング会社が、企業と政府に GI 理論を当てはめる物語。物語は架空、数学と AI の技術は実在 |
-| [`tools/`](tools) | Hands-on training materials for data analysis and visualisation with free public data. | 無料の公開データを使った、データ分析と可視化の実践教材 |
-| [`gallery/`](gallery) | A gallery of the case-study characters: themed picture books of scenes outside the main stories, and portraits of each character across the works. | ケーススタディの登場人物たちの画集。本編の外の場面を集めたテーマ別の画集と、作品ごとの肖像画 |
+2039年の春。９年前、メリディアン社は、８か国の情報機関の連絡官の会議（Five Eyes の５か国に、日本、フランス、ドイツを加えた Eight Eyes）のために、35次元の「国家安全保障環境多様体」の地図を１つ作った。８か国は、この地図に新しい数学を「接続」することを決める。中国の多様体「天網」の設計者の道具、専門家が定義した座標軸（Gluzman 氏の Strategic Manifold）、そして地図の品質の点検である。
 
-## Where to start / どこから読むか
+数学の「接続」は、多様体の上で、向きを点から点へ運ぶ決まりである。運んだ向きを輪に沿って一周させたとき、元に戻らないずれ（ホロノミー）が、偽の情報が入った線を浮かび上がらせる。
 
-- Mathematics first: [`theory/`](theory), then [`companion/`](companion)
-- Stories first: [`case-studies/`](case-studies)
-- 数学から：[`theory/`](theory)、次に [`companion/`](companion)
-- 物語から：[`case-studies/`](case-studies)
+つながりは、狙われる。新しい基準が決まる瞬間は、その基準をいちばん狂わせやすい瞬間でもあるからだ。「日本の窓口から漏れている」という噂、偽の「漏えいの証拠」、冬の海峡の危機。メリディアン社は、誰が指摘し、何を直したかを日付つきで８か国に配る「訂正の記録」を武器に、言えることと言えないことの線を引き続ける。
 
-## License / ライセンス
+その一方で、リンとカイトは恋人になり、英国とフランスの秘密取扱資格の届けという、もう１つの線と向き合う。元 BBC の記者ヒューゴ・マーウッド、法務責任者イモージェン・アシュクロフト、そして米国のデータ分析の会社ファーグラス社の３人が、物語に加わる。
 
-[CC BY 4.0](LICENSE)
+本作の主題は、「つなぐ前に、相手の前提を確認し、つないだことを、決められた相手に知らせる」ことである。新しい数学を地図につなぐときも、人と人がつながるときも、同じである。
 
+本書は、『ジオメトリック・インテリジェンス』理論（第1巻・第2巻）を企業や政府機関で経営施策や政策の立案に役立てるための使用方法を、ケース・スタディ・ストーリー形式で示すことを目的とする。
+
+ケース・スタディ・ストーリー中に登場する数学とデータ処理・データ解析技術・人工知能技術は、すべて実在するものである。なお、ケース・スタディのストーリー展開は架空の物語であり、登場する人物・組織も架空の存在である。各国の機関の名前は実在するが、人物は実在の職員を描いたものではない。Gluzman 氏の論考は実在する。物語の舞台は2039〜2040年で、制度と事実は、本書の執筆時点（2026年12月）の調べにもとづいて書いた。
+
+## 想定読者
+
+- 外交、安全保障、インテリジェンスの実務家と研究者、政策立案者
+- 政府を顧客に持つコンサルティング会社のコンサルタント
+- 秘密取扱資格や情報共有の枠組みに関わる法務、保安の担当者
+- 情報操作・影響工作の研究者
+- 微分幾何学、グラフの数学、点過程をデータ解析に応用したいデータサイエンティスト・機械学習エンジニア
+- 数学を社会の問題に使うことに関心のある学生
+
+## 登場する数学と手法
+
+接続とホロノミー、ベクトル拡散写像と接続ラプラシアン、引き戻し計量、角のある多様体、ランダース計量（フィンスラー計量）、リー括弧とベイカー・キャンベル・ハウスドルフの公式、普遍係数定理、11の点検の一覧、チーガーの不等式とオリヴィエの曲率、ホークス過程と円周の上の統計、フィッシャー計量、テンソル・外積・微分形式、正則化、コンヌの距離
+
+## ファイル構成
+
+| ファイル | 内容 |
+|---------|------|
+| ja/00_story_main.pdf | 本編（297ページ） |
+| ja/01_casestudy_GI_theory_mapping.pdf | 補助文書01：本編の場面と、GI 理論の対応。本編で GI 理論に加えたもの（地図の品質の点検の正式な手順、専門家の座標の接続、陳偉明の数学を取り込む条件、訂正の記録）と、加えなかったもの（9ページ） |
+| ja/02_mathematics.pdf | 補助文書02：本編の数学の解説（15節）。接続とホロノミー、ランダース計量、BCH の公式、普遍係数定理、正則化、引き戻し計量、固有次元、コンヌの距離、チーガーの不等式、フィッシャー計量、折れ目、ホークス過程、大偏差など（17ページ） |
+| ja/03_python_scripts.pdf | 補助文書03：本編の数字を確認する Python のコード15本の全文と実行の結果（22ページ） |
+| ja/04_domain_knowledge.pdf | 補助資料04：分野の知識。秘密取扱資格と身の回りの変化の届け、FIRS、Eight Eyes の各国の機関、AMLA と FIU、民間の会社が国家安全保障の分析に加わるときの契約の実態、本作の数学の出典など（67ページ） |
+| ja/05_character_growth.pdf | 補助文書05：本作における各登場人物の成長（14ページ） |
+| ja/06_character_relationships.pdf | 補助文書06：人物相関図。メリディアン社、８か国の連絡官、ファーグラス社の関わりと、訂正の記録、年表（11ページ） |
+| code/ | 本編の数字を確認する Python のコード（15本）と requirements.txt |
+| images/characters/ | 登場人物の肖像画（20点）。一覧は [images/characters/README.md](images/characters/README.md) |
+| images/scenes/ | 表紙、裏表紙、場面の挿絵、概念図（81点）。一覧は [images/scenes/README.md](images/scenes/README.md) |
+
+## コードの実行
+
+    pip install -r code/requirements.txt
+    cd code
+    python ee_py01_holonomy_loops.py
+
+ほかのコードも、同じように実行する。数値は、物語の中の架空の値か、説明のために作った架空のデータである。各コードは本編の数字を assert で点検する。
+
+## 画像について
+
+肖像画と場面の画像は、画像生成AIにより生成されたものである。詳細は [IMAGE_CREDITS.md](IMAGE_CREDITS.md) を参照。
+
+## 関連作品
+
+- 政府編「Eight Eyes の多様体」（前作）: [../eight-eyes-intelligence-integration/](../eight-eyes-intelligence-integration/)
+- 中国編「敵の多様体」: [../china-tianwang-dual-manifold/](../china-tianwang-dual-manifold/)
+- 社内・自主研究編「持ちこたえる多様体」: [../../meridian_in_house/withstanding-manifold/](../../meridian_in_house/withstanding-manifold/)
+- 人物の関係の年表: [../../character-relationships/](../../character-relationships/)
+- ジオメトリック・インテリジェンス Vol.1: [theory/Vol1/](../../../theory/Vol1/)
+- ジオメトリック・インテリジェンス Vol.2: [theory/Vol2/](../../../theory/Vol2/)
+
+## ライセンス
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+## 著者
+
+Étale Cohomology
