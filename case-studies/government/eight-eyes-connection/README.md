@@ -38,11 +38,23 @@
 | ファイル | 内容 |
 |---------|------|
 | ja/00_story_main.pdf | 本編（297ページ） |
+| ja/01_casestudy_GI_theory_mapping.pdf | 補助文書01：本編の場面と、GI 理論の対応。本編で GI 理論に加えたもの（地図の品質の点検の正式な手順、専門家の座標の接続、陳偉明の数学を取り込む条件、訂正の記録）と、加えなかったもの（9ページ） |
+| ja/02_mathematics.pdf | 補助文書02：本編の数学の解説（15節）。接続とホロノミー、ランダース計量、BCH の公式、普遍係数定理、正則化、引き戻し計量、固有次元、コンヌの距離、チーガーの不等式、フィッシャー計量、折れ目、ホークス過程、大偏差など（17ページ） |
+| ja/03_python_scripts.pdf | 補助文書03：本編の数字を確認する Python のコード15本の全文と実行の結果（20ページ） |
 | ja/04_domain_knowledge.pdf | 補助資料04：分野の知識。秘密取扱資格と身の回りの変化の届け、FIRS、Eight Eyes の各国の機関、AMLA と FIU、民間の会社が国家安全保障の分析に加わるときの契約の実態、本作の数学の出典など（67ページ） |
 | ja/05_character_growth.pdf | 補助文書05：本作における各登場人物の成長（14ページ） |
 | ja/06_character_relationships.pdf | 補助文書06：人物相関図。メリディアン社、８か国の連絡官、ファーグラス社の関わりと、訂正の記録、年表（11ページ） |
+| code/ | 本編の数字を確認する Python のコード（15本）と requirements.txt |
 | images/characters/ | 登場人物の肖像画（20点）。一覧は [images/characters/README.md](images/characters/README.md) |
 | images/scenes/ | 表紙、裏表紙、場面の挿絵、概念図（81点）。一覧は [images/scenes/README.md](images/scenes/README.md) |
+
+## コードの実行
+
+    pip install -r code/requirements.txt
+    cd code
+    python ee_py01_holonomy_loops.py
+
+ほかのコードも、同じように実行する。数値は、物語の中の架空の値か、説明のために作った架空のデータである。各コードは本編の数字を assert で点検する。
 
 ## 画像について
 
