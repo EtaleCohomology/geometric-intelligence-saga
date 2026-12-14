@@ -41,10 +41,13 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 | [`Yuki/`](Yuki) | ユキ（アナリスト） |
 | [`Ken_Hasebe/`](Ken_Hasebe) | 長谷部 健（数学者。MUCAM の数学顧問） |
 | [`Kaito_and_Lin/`](Kaito_and_Lin) | カイトとリン（２人の画像。本編に載せた画像と、本編に載せない画像、２人の暮らしの画集） |
+| [`Riem_Kurata_and_Liluru/`](Riem_Kurata_and_Liluru) | リーム、倉田教授、リルル先生（３人の画像。本編に載せない画像） |
 
 （人物のフォルダは、肖像画がそろったものから、順に加えます）
 
 `Kaito_and_Lin/` だけは、肖像画ではなく、２人の画像のフォルダです。中の決まりは、[`Kaito_and_Lin/README.md`](Kaito_and_Lin/README.md) にあります。リンとカイトの暮らしの画集（PDF）も、このフォルダに置きます。
+
+`Riem_Kurata_and_Liluru/` も、肖像画ではなく、３人の画像のフォルダです。中の決まりは、[`Riem_Kurata_and_Liluru/README.md`](Riem_Kurata_and_Liluru/README.md) にあります。
 
 `Riem_Stream/` には、肖像画のほかに、リームの画像を `images/` に置いています。中の決まりは、[`Riem_Stream/README.md`](Riem_Stream/README.md) にあります。
 
