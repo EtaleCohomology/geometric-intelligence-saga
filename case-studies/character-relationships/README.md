@@ -7,6 +7,7 @@ GI ケーススタディ・ストーリーの登場人物どうしの関係が�
 | [lin_and_kaito.pdf](lin_and_kaito.pdf) | リンとカイト | 同僚から、告白、婚約、結婚、そしてリンの妊娠まで |
 | [yuki_and_julian.pdf](yuki_and_julian.pdf) | ユキとジュリアン | 仕事の相棒から、結婚まで |
 | [riem_and_ryo.pdf](riem_and_ryo.pdf) | リームと遼 | 恋人から、結婚、晩餐会、ロンドンでの暮らし、そしてリームの妊娠まで |
+| [minoru_and_ayaka.pdf](minoru_and_ayaka.pdf) | 佐藤 実と水野 彩花 | 学部のころの恋人から、結婚、ロンドンでの暮らしまで |
 
 ## ご注意
 
