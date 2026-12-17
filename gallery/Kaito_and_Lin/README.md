@@ -13,6 +13,7 @@
 | [`images/in-story/`](images/in-story) | ケーススタディの本編に載せた画像 |
 | [`images/gallery-only/`](images/gallery-only) | 本編には載せず、このフォルダにだけ置く画像 |
 | [`images/gallery-only-2/`](images/gallery-only-2) | 本編には載せず、このフォルダにだけ置く画像（その２。カイトが東京の研修で不在のあいだ、リンがロンドンの職場と家でカイトを恋しく思う場面、10枚） |
+| [`images/gallery-only-3/`](images/gallery-only-3) | 本編には載せず、このフォルダにだけ置く画像（その３。東京の研修のあいだ、カイトがホテルの部屋でリンを恋しく思う場面、8枚） |
 
 ### 画集（PDF）
 
