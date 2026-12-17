@@ -12,6 +12,7 @@
 | `*.pdf` | ２人の暮らしを、テーマごとに集めた画集（キャプションつき） |
 | [`images/in-story/`](images/in-story) | ケーススタディの本編に載せた画像 |
 | [`images/gallery-only/`](images/gallery-only) | 本編には載せず、このフォルダにだけ置く画像 |
+| [`images/gallery-only-2/`](images/gallery-only-2) | 本編には載せず、このフォルダにだけ置く画像（その２。カイトが東京の研修で不在のあいだ、リンがロンドンの職場と家でカイトを恋しく思う場面、10枚） |
 
 ### 画集（PDF）
 
