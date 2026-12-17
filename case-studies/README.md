@@ -41,6 +41,9 @@ GI (Geometric Intelligence) 理論を様々な領域に適用したケースス�
 ### 人物相関図
 [character-relationships/](character-relationships/) — 登場人物どうしの関係（リンとカイト、ユキとジュリアン、リームと遼）が、どの作品で、どう進むかを並べた年表。まだ公開していない作品の筋を含む
 
+### 人物設定
+[character-profiles/](character-profiles/) — 登場人物ひとりずつの設定（リン、カイト、ユキの名前、水野 彩花、ジュリアン・フェネリー）。まだ公開していない作品の筋を含む
+
 ## 言語
 
 各ケーススタディは複数言語版で公開される。
