@@ -46,6 +46,7 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 | [`Haruka_Takano/`](Haruka_Takano) | 高野 遥（たかの はるか。東京の研修の講師） |
 | [`Ayaka_Mizuno/`](Ayaka_Mizuno) | 水野 彩花（みずの あやか。東京の研修の講師） |
 | [`Julian_Fennelly/`](Julian_Fennelly) | ジュリアン・フェネリー（チャートライトの一員。本編に載せない画像） |
+| [`Minoru_Sato/`](Minoru_Sato) | 佐藤 実（さとう みのる。東京の BI エンジニア。本編に載せない画像） |
 
 （人物のフォルダは、肖像画がそろったものから、順に加えます）
 
