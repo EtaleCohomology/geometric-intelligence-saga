@@ -14,6 +14,8 @@
 | [`images/gallery-only/`](images/gallery-only) | 本編には載せず、このフォルダにだけ置く画像 |
 | [`images/gallery-only-2/`](images/gallery-only-2) | 本編には載せず、このフォルダにだけ置く画像（その２。カイトが東京の研修で不在のあいだ、リンがロンドンの職場と家でカイトを恋しく思う場面、10枚） |
 | [`images/gallery-only-3/`](images/gallery-only-3) | 本編には載せず、このフォルダにだけ置く画像（その３。東京の研修のあいだ、カイトがホテルの部屋でリンを恋しく思う場面、8枚） |
+| [`images/gallery-only-4/`](images/gallery-only-4) | 本編には載せず、このフォルダにだけ置く画像（その４。研修の最後の日、東京で再会したカイトとリンが、東京タワーのあたりを散策する場面、5枚） |
+| [`images/gallery-only-5/`](images/gallery-only-5) | 本編には載せず、このフォルダにだけ置く画像（その５。時期は未定。乗馬のデートと、馬を見る休日の場面、4枚） |
 
 ### 画集（PDF）
 
