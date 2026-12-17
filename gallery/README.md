@@ -48,6 +48,7 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 | [`Julian_Fennelly/`](Julian_Fennelly) | ジュリアン・フェネリー（チャートライトの一員。本編に載せない画像） |
 | [`Minoru_Sato/`](Minoru_Sato) | 佐藤 実（さとう みのる。東京の BI エンジニア。本編に載せない画像） |
 | [`Sato_Yuki_and_Kaito/`](Sato_Yuki_and_Kaito) | 佐藤さん、ユキ、カイト（３人の画像。東京の研修の合間の街歩き。本編に載せない画像） |
+| [`Minoru_and_Ayaka/`](Minoru_and_Ayaka) | 佐藤 実さんと水野 彩花さん（２人の画像。日本の各地を旅する場面。本編に載せない画像） |
 
 （人物のフォルダは、肖像画がそろったものから、順に加えます）
 
@@ -56,6 +57,8 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 `Riem_Kurata_and_Liluru/` も、肖像画ではなく、３人の画像のフォルダです。中の決まりは、[`Riem_Kurata_and_Liluru/README.md`](Riem_Kurata_and_Liluru/README.md) にあります。
 
 `Sato_Yuki_and_Kaito/` も、肖像画ではなく、３人の画像のフォルダです。中の決まりは、[`Sato_Yuki_and_Kaito/README.md`](Sato_Yuki_and_Kaito/README.md) にあります。
+
+`Minoru_and_Ayaka/` も、肖像画ではなく、２人の画像のフォルダです。中の決まりは、[`Minoru_and_Ayaka/README.md`](Minoru_and_Ayaka/README.md) にあります。
 
 `Riem_Stream/` には、肖像画のほかに、リームの画像を `images/` に置いています。中の決まりは、[`Riem_Stream/README.md`](Riem_Stream/README.md) にあります。
 
