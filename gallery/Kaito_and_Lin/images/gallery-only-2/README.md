@@ -6,9 +6,9 @@
 
 ## 場面の解説　カイトのいないロンドン
 
-2039年５月22日から６月18日まで、カイトは、ユキと一緒に東京の三田で研修を受けるため、ロンドンを離れていました（『メリディアン社への来訪者』で決まり、『Eight Eyes の接続』に書かれた出張です）。約４週間、メリディアン社の職場には、カイトの席だけが空いていました。
+2039年５月22日から６月18日まで、カイトは、ユキと一緒に東京の三田で研修を受けるため、ロンドンを離れていました（『メリディアン社への来訪者』で決まり、『Eight Eyes の接続』に書かれた出張です）。メリディアン社の職場には、カイトの席だけが空いていました。リンが東京に加わったのは、研修の最後の１週間だけです。
 
-このフォルダの画像は、その４週間に、ロンドンに残ったリンが、カイトを恋しく思って過ごす場面です。
+このフォルダの画像は、リンが東京に発つまでの約３週間、ロンドンに残ったリンが、カイトを恋しく思って過ごす場面です。[`../gallery-only-3/`](../gallery-only-3) の、東京のカイトの画像と対になっています。
 
 **昼、職場で**
 
@@ -16,11 +16,11 @@
 
 **夜、家で**
 
-家に帰ると、リンは、パソコンやスマートフォンに、カイトの写真を映して眺めます。カメラを手に笑うカイト、スーツ姿で街に立つカイト。机に腕を重ねて写真を見つめ、毛布にくるまって枕を抱え、カイトが帰ってくる日まで、さみしさをやり過ごします。
+家に帰ると、リンは、パソコンやスマートフォンに、カイトの写真を映して眺めます。カメラを手に笑うカイト、スーツ姿で街に立つカイト。机に腕を重ねて写真を見つめ、毛布にくるまって枕を抱え、東京に発つ日まで、さみしさをやり過ごします。
 
 **このあと**
 
-研修を終えたカイトは、６月18日にロンドンへ戻ります。その翌日の６月19日、カイトは、遠回りの道とミレニアム・ブリッジで、リンに気持ちを伝えます（『Eight Eyes の接続』）。この画像の時期の２人は、まだ交際を始める前です。そのため、リンの髪は、交際を始める前の決まりどおり、後ろで結んでいます。
+研修の最後の１週間に、リンも東京に加わります。３人がロンドンに戻ったのは、６月19日、日曜日の朝です。その日の夕方、カイトは、遠回りの道とミレニアム・ブリッジで、リンに気持ちを伝えます（『Eight Eyes の接続』）。この画像の時期の２人は、まだ交際を始める前です。そのため、リンの髪は、交際を始める前の決まりどおり、後ろで結んでいます。
 
 ## ファイル名の決まり
 
@@ -46,7 +46,7 @@
 
 <table>
 <tr><td align="center" valign="top" width="33%"><a href="2039-06_lin-looking-at-kaito-photo-pink-cardigan.jpg"><img src="2039-06_lin-looking-at-kaito-photo-pink-cardigan.jpg" width="260" alt="夜の部屋で、パソコンに映したカイトの写真を見つめる"></a><br>夜の部屋で、パソコンに映したカイトの写真を見つめる<br><sub><code>2039-06_lin-looking-at-kaito-photo-pink-cardigan.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="2039-06_lin-looking-at-kaito-photo-with-camera.jpg"><img src="2039-06_lin-looking-at-kaito-photo-with-camera.jpg" width="260" alt="寝る前に、カメラを手に笑うカイトの写真を開く"></a><br>寝る前に、カメラを手に笑うカイトの写真を開く<br><sub><code>2039-06_lin-looking-at-kaito-photo-with-camera.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="2039-06_lin-resting-on-arms-looking-at-kaito-photo.jpg"><img src="2039-06_lin-resting-on-arms-looking-at-kaito-photo.jpg" width="260" alt="机に腕を重ね、画面の中のカイトの写真を眺めて、さみしさをやり過ごす"></a><br>机に腕を重ね、画面の中のカイトの写真を眺めて、さみしさをやり過ごす<br><sub><code>2039-06_lin-resting-on-arms-looking-at-kaito-photo.jpg</code></sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="2039-06_lin-holding-phone-looking-at-kaito-photo.jpg"><img src="2039-06_lin-holding-phone-looking-at-kaito-photo.jpg" width="260" alt="スマートフォンを手に、画面の中で笑うカイトの写真を見る"></a><br>スマートフォンを手に、画面の中で笑うカイトの写真を見る<br><sub><code>2039-06_lin-holding-phone-looking-at-kaito-photo.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="2039-06_lin-hugging-pillow-on-bed.jpg"><img src="2039-06_lin-hugging-pillow-on-bed.jpg" width="260" alt="ベッドの上で毛布にくるまり、枕を抱えて、帰りの日を数える"></a><br>ベッドの上で毛布にくるまり、枕を抱えて、帰りの日を数える<br><sub><code>2039-06_lin-hugging-pillow-on-bed.jpg</code></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="2039-06_lin-holding-phone-looking-at-kaito-photo.jpg"><img src="2039-06_lin-holding-phone-looking-at-kaito-photo.jpg" width="260" alt="スマートフォンを手に、画面の中で笑うカイトの写真を見る"></a><br>スマートフォンを手に、画面の中で笑うカイトの写真を見る<br><sub><code>2039-06_lin-holding-phone-looking-at-kaito-photo.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="2039-06_lin-hugging-pillow-on-bed.jpg"><img src="2039-06_lin-hugging-pillow-on-bed.jpg" width="260" alt="ベッドの上で毛布にくるまり、枕を抱えて、東京に発つ日を数える"></a><br>ベッドの上で毛布にくるまり、枕を抱えて、東京に発つ日を数える<br><sub><code>2039-06_lin-hugging-pillow-on-bed.jpg</code></sub></td></tr>
 </table>
 
 ## ご注意
