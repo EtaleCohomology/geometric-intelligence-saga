@@ -37,7 +37,8 @@
 | ja/03_python_scripts.pdf | 補助文書03：計算を再現するコードの全文と実行の結果 |
 | ja/04_domain_knowledge.pdf | 補助文書04：舞台の場所、ヒステリシスという言葉、カタストロフィ理論の歴史と批判、手法の整理 |
 | ja/05_character_growth.pdf | 補助文書05：登場人物の成長 |
-| ja/07_related_works.pdf | 補助文書07：公開済みのほかの作品との関係 |
+| ja/06_character_relationships.pdf | 補助文書06：人物相関図と、物語の中の日付 |
+| ja/07_related_stories.pdf | 補助文書07：公開済みのほかのケーススタディ・ストーリーとの関係 |
 | code/figures/ | 計算と図のコード（15本） |
 | code/requirements.txt | 必要なライブラリ |
 | images/characters/ | 登場人物の肖像画（6点）。[一覧](images/characters/README.md) |
