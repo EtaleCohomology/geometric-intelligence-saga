@@ -32,9 +32,11 @@
 | ファイル | 内容 |
 |---------|------|
 | ja/00_story_main.pdf | 本編 |
+| ja/01_casestudy_GI_theory_mapping.pdf | 補助文書01：本編の場面と GI 理論の対応 |
 | ja/02_mathematics.pdf | 補助文書02：本編で使われた数学の解説（計算の例15） |
 | ja/03_python_scripts.pdf | 補助文書03：計算を再現するコードの全文と実行の結果 |
 | ja/04_domain_knowledge.pdf | 補助文書04：舞台の場所、ヒステリシスという言葉、カタストロフィ理論の歴史と批判、手法の整理 |
+| ja/05_character_growth.pdf | 補助文書05：登場人物の成長 |
 | ja/07_related_works.pdf | 補助文書07：公開済みのほかの作品との関係 |
 | code/figures/ | 計算と図のコード（15本） |
 | code/requirements.txt | 必要なライブラリ |
