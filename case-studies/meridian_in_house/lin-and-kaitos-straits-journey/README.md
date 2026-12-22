@@ -36,9 +36,26 @@ CFO は、規制が緩めば売上は元に戻ると見通す。CRO は、取引
 | ファイル | 内容 |
 |---------|------|
 | ja/00_story_main.pdf | 本編 |
+| ja/01_casestudy_GI_theory_mapping.pdf | 補助文書01：本編の場面と GI 理論の対応 |
+| ja/02_mathematics.pdf | 補助文書02：本編で使われた数学の解説（第1節〜第8節） |
+| ja/03_python_scripts.pdf | 補助文書03：計算を再現するコードの全文と実行の結果 |
+| ja/04_domain_knowledge.pdf | 補助文書04：財務部門とリスク管理部門、舞台の場所、保安の実務、手法の整理 |
+| ja/05_character_growth.pdf | 補助文書05：登場人物の成長 |
+| ja/06_character_relationships.pdf | 補助文書06：人物相関図と、物語の中の日付 |
+| ja/07_related_stories.pdf | 補助文書07：公開済みのほかのケーススタディ・ストーリーとの関係 |
+| code/figures/ | 計算と図のコード（13本） |
+| code/requirements.txt | 必要なライブラリ |
 | images/characters/ | 登場人物の肖像画（15点）。[一覧](images/characters/README.md) |
 | images/scenes/ | 表紙・場面の挿絵・概念図（70点）。[一覧](images/scenes/README.md) |
 | images/figures/ | Python で描いた図（15点）。[一覧](images/figures/README.md) |
+
+## コードの実行
+
+    pip install -r code/requirements.txt
+    cd code/figures
+    python tw_py13_math_numbers.py
+
+ほかのコードも、同じように実行する。計算に使う数値は、物語の中の架空の数値か、説明のために作った架空のデータである。図の日本語は、Noto Sans CJK JP のフォントで描く。
 
 ## 画像について
 

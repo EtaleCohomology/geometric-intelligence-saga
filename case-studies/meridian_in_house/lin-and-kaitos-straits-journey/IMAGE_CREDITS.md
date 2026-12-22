@@ -18,7 +18,7 @@ Google Gemini により、Étale Cohomology の指示のもとで生成した。
 
 ## Python（Matplotlib）で描いた図（15点）
 
-計算の結果と考え方を示す図は、Python（Matplotlib）で描いた。数値は、物語の中の架空の数値か、説明のために作った架空のデータである。
+計算の結果と考え方を示す図は、Python（Matplotlib）で描いた。描くコードは code/figures/ にある。数値は、物語の中の架空の数値か、説明のために作った架空のデータである。
 
 - tw_SEC06_canal_s_folder.jpg：canal_s のフォルダの中身（第1章）
 - tw_SEC05_canal_s.jpg：運河のＳ字（第1章）
