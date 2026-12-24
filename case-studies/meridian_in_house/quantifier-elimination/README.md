@@ -37,10 +37,17 @@
 | ファイル | 内容 |
 |---------|------|
 | ja/00_story_main.pdf | 本編 |
+| ja/01_casestudy_GI_theory_mapping.pdf | 補助資料01：本編の場面と、GI 理論・経営環境多様体の対応 |
+| ja/02_mathematics.pdf | 補助資料02：本文に出てくる数学の、計算の例と注意 |
+| ja/03_python_scripts.pdf | 補助資料03：本文と補助資料02の数を計算し、図を描く Python のコード |
+| ja/04_domain_knowledge.pdf | 補助資料04：本作の背景にある分野の知識 |
+| ja/05_character_growth.pdf | 補助資料05：本作の登場人物は、何を学び、どう変わったか |
+| ja/06_character_relationships.pdf | 補助資料06：人物の関係と、物語の中の日付 |
+| ja/07_related_stories.pdf | 補助資料07：本作と、同じ時間軸の上にあるほかの GI ケーススタディ・ストーリーとのつながり |
 | images/characters/ | 登場人物の肖像画（16点）。[一覧](images/characters/README.md) |
 | images/scenes/ | 表紙・場面の挿絵・概念図（47点）。[一覧](images/scenes/README.md) |
 | images/figures/ | Python で描いた図（4点）。[一覧](images/figures/README.md) |
-| code/figures/ | 図を描いた Python のコード（4本）と requirements.txt |
+| code/figures/ | 図を描き、本文と補助資料02の数を計算する Python のコード（5本）。requirements.txt は code/ にある |
 
 ## 画像について
 
