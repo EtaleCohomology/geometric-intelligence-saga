@@ -1,0 +1,19 @@
+# 登場人物の肖像画（characters）
+
+『量化子の消去』の登場人物の肖像画です（16点）。画像を押すと、大きな画像が開きます。
+
+作品の説明は、[../../README.md](../../README.md) にあります。
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="ym_P01_Lin.jpg"><img src="ym_P01_Lin.jpg" width="260" alt="リン（シニア数理アナリスト）"></a><br>リン（シニア数理アナリスト）<br><sub><code>ym_P01_Lin.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P02_Kaito.jpg"><img src="ym_P02_Kaito.jpg" width="260" alt="カイト（シニアソフトウェアエンジニア）"></a><br>カイト（シニアソフトウェアエンジニア）<br><sub><code>ym_P02_Kaito.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P03_Yuki.jpg"><img src="ym_P03_Yuki.jpg" width="260" alt="ユキ（アナリスト）"></a><br>ユキ（アナリスト）<br><sub><code>ym_P03_Yuki.jpg</code></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="ym_P04_Julian.jpg"><img src="ym_P04_Julian.jpg" width="260" alt="ジュリアン・フェネリー（チャートライト）"></a><br>ジュリアン・フェネリー（チャートライト）<br><sub><code>ym_P04_Julian.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P05_Riem_Stream.jpg"><img src="ym_P05_Riem_Stream.jpg" width="260" alt="リーム・ストリーム（CEO）"></a><br>リーム・ストリーム（CEO）<br><sub><code>ym_P05_Riem_Stream.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P06_Professor_Kurata.jpg"><img src="ym_P06_Professor_Kurata.jpg" width="260" alt="倉田教授（シニアアドバイザー）"></a><br>倉田教授（シニアアドバイザー）<br><sub><code>ym_P06_Professor_Kurata.jpg</code></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="ym_P07_Liluru.jpg"><img src="ym_P07_Liluru.jpg" width="260" alt="リルル先生（主席科学顧問）"></a><br>リルル先生（主席科学顧問）<br><sub><code>ym_P07_Liluru.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P08_Chinatsu_Hayase.jpg"><img src="ym_P08_Chinatsu_Hayase.jpg" width="260" alt="早瀬 千夏（顧客との対応と聞き取りの担当）"></a><br>早瀬 千夏（顧客との対応と聞き取りの担当）<br><sub><code>ym_P08_Chinatsu_Hayase.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P09_Gareth_Price.jpg"><img src="ym_P09_Gareth_Price.jpg" width="260" alt="ガレス・プライス（保安責任者）"></a><br>ガレス・プライス（保安責任者）<br><sub><code>ym_P09_Gareth_Price.jpg</code></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="ym_P10_Ayaka_Mizuno.jpg"><img src="ym_P10_Ayaka_Mizuno.jpg" width="260" alt="水野 彩花（東京の研修の講師）"></a><br>水野 彩花（東京の研修の講師）<br><sub><code>ym_P10_Ayaka_Mizuno.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P11_Minoru_Sato.jpg"><img src="ym_P11_Minoru_Sato.jpg" width="260" alt="佐藤 実（BI エンジニア）"></a><br>佐藤 実（BI エンジニア）<br><sub><code>ym_P11_Minoru_Sato.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P12_Chihiro_Yamaguchi.jpg"><img src="ym_P12_Chihiro_Yamaguchi.jpg" width="260" alt="山口 千尋（日本銀行調査統計局のエコノミスト）"></a><br>山口 千尋（日本銀行調査統計局のエコノミスト）<br><sub><code>ym_P12_Chihiro_Yamaguchi.jpg</code></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="ym_P13_Koichi_Soma.jpg"><img src="ym_P13_Koichi_Soma.jpg" width="260" alt="相馬 恒一（内閣府経済社会総合研究所の研究官）"></a><br>相馬 恒一（内閣府経済社会総合研究所の研究官）<br><sub><code>ym_P13_Koichi_Soma.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P14_Ken_Hasebe.jpg"><img src="ym_P14_Ken_Hasebe.jpg" width="260" alt="長谷部 健（代数幾何学の数学者）"></a><br>長谷部 健（代数幾何学の数学者）<br><sub><code>ym_P14_Ken_Hasebe.jpg</code></sub></td><td align="center" valign="top" width="33%"><a href="ym_P15_Jun_Sugita.jpg"><img src="ym_P15_Jun_Sugita.jpg" width="260" alt="杉田 純（MUCAM 社の社員）"></a><br>杉田 純（MUCAM 社の社員）<br><sub><code>ym_P15_Jun_Sugita.jpg</code></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="ym_P16_Shinji_Izumitani.jpg"><img src="ym_P16_Shinji_Izumitani.jpg" width="260" alt="泉谷 真司（複雑系の科学の研究者）"></a><br>泉谷 真司（複雑系の科学の研究者）<br><sub><code>ym_P16_Shinji_Izumitani.jpg</code></sub></td></tr>
+</table>
+
+## ご注意
+
+- すべての登場人物は架空の存在であり、実在の人物との類似は偶然です
+- 画像の作り方は、[../../IMAGE_CREDITS.md](../../IMAGE_CREDITS.md) にあります
