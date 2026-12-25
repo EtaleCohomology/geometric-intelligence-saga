@@ -3,7 +3,7 @@
 『量化子の消去』の本文と補助資料02（数学篇）の数を、すべて計算し直すコード。
 
 動かし方：python ym_py05_math_numbers.py
-図は描かない。計算の結果を画面に表示する。
+図は描かない。計算の結果を画面に表示する。scipy が必要。
 """
 import itertools
 import numpy as np
@@ -69,7 +69,7 @@ def sec7_gluzman():
 
 
 def sec8_cournot():
-    print("== 8. 2社のクールノーの競争（第7章、補助資料02第8節）")
+    print("== 8. 2社のクールノーの競争（第2章、第7章、補助資料02第13節）")
     def eq(a, b, c1, c2):
         q1 = (a - 2 * c1 + c2) / (3 * b)
         q2 = (a - 2 * c2 + c1) / (3 * b)
@@ -105,7 +105,48 @@ def sec10_global_game():
     print("  下からの連鎖と上からの連鎖が、例では 50 でぶつかる（説明のための値）")
 
 
+
+
+def sec11_more():
+    print("== 11. 補助資料02のそのほかの計算例")
+    for P in (100, 120):
+        b, a = P - 95, P - 98
+        print(f"  価格 {P} 円：利益 {b} 円 → {a} 円、{(b - a) / b:.0%} 減る")
+    import math
+    for rho in (0.9, 0.5, 0.0, -0.5):
+        print(f"  相関 {rho}：距離 √(2(1-ρ)) = {math.sqrt(2 * (1 - rho)):.3f}")
+    from scipy import stats
+    for k in (3, 5, 10):
+        pn = 2 * stats.norm.sf(k); pt = 2 * stats.t.sf(k * math.sqrt(3), 3)
+        print(f"  標準偏差の {k} 倍を超える確率：正規 {pn:.3g}、t(3) {pt:.3g}")
+    for lam in (0, 1, 3, 10):
+        p = math.exp(lam) / (math.exp(lam) + 1)
+        print(f"  量子応答：λ = {lam} で手 A の確率 {p:.6f}")
+    A = np.array([[0.9, 0.2], [0.0, 0.5]])
+    print("  行列の固有値", np.linalg.eigvals(A))
+    z = np.array([0.0, 1.0])
+    for t in range(5):
+        print(f"    {t} 期目 u = {z[0]:.3f}, v = {z[1]:.3f}"); z = A @ z
+    for K in (0.2, 0.5, 0.8, 1.0):
+        print(f"  K = {K}：分子の K から来る割合 1/(1+K) = {1 / (1 + K):.0%}")
+    # 顕示選好の弱公理の例
+    for name, obs in (("矛盾しない例", [((1, 2), (2, 1)), ((2, 1), (1, 2))]),
+                      ("矛盾する例", [((1, 1), (3, 1)), ((1, 2), (1, 2))])):
+        (p1, x1), (p2, x2) = obs
+        c = lambda p, x: p[0] * x[0] + p[1] * x[1]
+        r12 = c(p1, x2) <= c(p1, x1); r21 = c(p2, x1) <= c(p2, x2)
+        print(f"  {name}：1回目に2回目が買えた {r12}、2回目に1回目が買えた {r21}、弱公理に反する {r12 and r21}")
+    op_n = 80
+    op_d = 80 - (600 - 600 * 0.8) + (300 - 300 * 0.8)    # ドルが円に対して２割安くなる
+    op_y = 80 - (600 - 600 / 1.2) + (300 - 300 / 1.2)    # 円がドルに対して２割高くなる
+    for name, op in (("ふだん", op_n), ("ドルが２割安くなる", op_d), ("円が２割高くなる", op_y)):
+        ni = op * 0.7; cash = 120 + ni + 40 - 60 - 30 - 20
+        print(f"  ストレステスト（{name}）：営業利益 {op:.0f}、当期の利益 {ni:.0f}、期末の現金 {cash:.0f}、約束の50億円との差 {cash - 50:.0f}")
+    print("  クールノー：c1 を 10 から 25 に上げると", (100 - 2 * 10 + 10) / 3, "→", (100 - 2 * 25 + 10) / 3, "（q1）、",
+          (100 - 2 * 10 + 10) / 3, "→", (100 - 2 * 10 + 25) / 3, "（q2）")
+
+
 if __name__ == "__main__":
     for f in (sec1_apple_market, sec2_cubic_fold, sec3_discriminant, sec4_groebner, sec5_ar1,
-              sec6_triangle, sec7_gluzman, sec8_cournot, sec9_carvajal, sec10_global_game):
+              sec6_triangle, sec7_gluzman, sec8_cournot, sec9_carvajal, sec10_global_game, sec11_more):
         f()
