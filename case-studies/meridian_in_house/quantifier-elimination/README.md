@@ -46,8 +46,8 @@
 | ja/07_related_stories.pdf | 補助資料07：本作と、同じ時間軸の上にあるほかの GI ケーススタディ・ストーリーとのつながり |
 | images/characters/ | 登場人物の肖像画（16点）。[一覧](images/characters/README.md) |
 | images/scenes/ | 表紙・場面の挿絵・概念図（47点）。[一覧](images/scenes/README.md) |
-| images/figures/ | Python で描いた図（4点）。[一覧](images/figures/README.md) |
-| code/figures/ | 図を描き、本文と補助資料02の数を計算する Python のコード（5本）。requirements.txt は code/ にある |
+| images/figures/ | Python で描いた図（10点）。[一覧](images/figures/README.md) |
+| code/figures/ | 図を描き、本文と補助資料02の数を計算する Python のコード（11本）。requirements.txt は code/ にある |
 
 ## 画像について
 
