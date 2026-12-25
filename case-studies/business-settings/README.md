@@ -7,7 +7,6 @@ GI ケーススタディ・ストーリーに出てくる架空の会社の、�
 | [meridian_founding_settings.pdf](meridian_founding_settings.pdf) | メリディアン社の創業のときの設定。資本構成、取締役会、経営諮問委員会を、新しい会社を作るときの考え方として、英国の制度とあわせて説明する |
 | [meridian_nadir_long_term_scenario.pdf](meridian_nadir_long_term_scenario.pdf) | メリディアン社とナディールの長期シナリオ（2039年〜2070年代）。のれん分け、ナディールの分社化、資本金と知的財産の使用料、各国の会社と基準づくりまで |
 | [fictional_GI_casestudy_three_company_consulting_estimate.pdf](fictional_GI_casestudy_three_company_consulting_estimate.pdf) | メリディアン社、モンスーン・ブリッジ・パートナーズ社、三田リスク・アンド・プランニング社の３社が、１つのクライアントに共同でコンサルティングを届けるとしたら、いくらくらいになるかの概算の試算（2026年12月の日本のコンサルティング業界の相場が基準）。各ページに「フィクション」の表示を入れたもの |
-| [three_company_consulting_estimate.pdf](three_company_consulting_estimate.pdf) | 上の概算見積表の、「フィクション」の表示を入れる前のもの。中身の数字は同じ |
 
 ## ご注意
 
