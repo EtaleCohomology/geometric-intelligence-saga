@@ -50,6 +50,10 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 | [`Sato_Yuki_and_Kaito/`](Sato_Yuki_and_Kaito) | 佐藤さん、ユキ、カイト（３人の画像。東京の研修の合間の街歩き。本編に載せない画像） |
 | [`Minoru_and_Ayaka/`](Minoru_and_Ayaka) | 佐藤 実さんと水野 彩花さん（２人の画像。日本の各地を旅する場面。本編に載せない画像） |
 | [`Shinji_Izumitani/`](Shinji_Izumitani) | 泉谷 真司（いずみたに しんじ。名古屋大学の准教授。カオス理論と複雑系の数学者。本編に載せない画像） |
+| [`Solveig_Strom/`](Solveig_Strom) | ソルヴェイ・ストロム（リームの親戚。ノルウェーのトロンハイムに住む水文学の大学院生。本編に載せない画像） |
+| [`riem_and_ryo/`](riem_and_ryo) | リームと氷見 遼（ひみ りょう。リームの夫）（２人の画像。本編に載せない画像） |
+| [`Eleanor_Thornbury/`](Eleanor_Thornbury) | エレノア・ソーンベリー（Eleanor Thornbury。リームの非常勤の助言役。元高級ブランドの経営幹部。本編に載せない画像） |
+| [`Catherine_Whitcombe/`](Catherine_Whitcombe) | キャサリン・ウィットコム（Catherine Whitcombe。リームの非常勤の助言役。元高等法院の裁判官、元 IPCO の司法委員。本編に載せない画像） |
 
 （人物のフォルダは、肖像画がそろったものから、順に加えます）
 
@@ -60,6 +64,8 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 `Sato_Yuki_and_Kaito/` も、肖像画ではなく、３人の画像のフォルダです。中の決まりは、[`Sato_Yuki_and_Kaito/README.md`](Sato_Yuki_and_Kaito/README.md) にあります。
 
 `Minoru_and_Ayaka/` も、肖像画ではなく、２人の画像のフォルダです。中の決まりは、[`Minoru_and_Ayaka/README.md`](Minoru_and_Ayaka/README.md) にあります。
+
+`riem_and_ryo/` も、肖像画ではなく、２人の画像のフォルダです。中の決まりは、[`riem_and_ryo/README.md`](riem_and_ryo/README.md) にあります。
 
 `Riem_Stream/` には、肖像画のほかに、リームの画像を `images/` に置いています。中の決まりは、[`Riem_Stream/README.md`](Riem_Stream/README.md) にあります。
 
