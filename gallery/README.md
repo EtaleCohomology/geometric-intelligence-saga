@@ -54,6 +54,7 @@ GI ケーススタディ・ストーリーの登場人物たちの画集です�
 | [`riem_and_ryo/`](riem_and_ryo) | リームと氷見 遼（ひみ りょう。リームの夫）（２人の画像。本編に載せない画像） |
 | [`Eleanor_Thornbury/`](Eleanor_Thornbury) | エレノア・ソーンベリー（Eleanor Thornbury。リームの非常勤の助言役。元高級ブランドの経営幹部。本編に載せない画像） |
 | [`Catherine_Whitcombe/`](Catherine_Whitcombe) | キャサリン・ウィットコム（Catherine Whitcombe。リームの非常勤の助言役。元高等法院の裁判官、元 IPCO の司法委員。本編に載せない画像） |
+| [`Naoko_Makabe/`](Naoko_Makabe) | 真壁 直子（まかべ なおこ／Naoko Makabe。リームの非常勤の助言役。元大手製造業の CSCO（最高サプライチェーン責任者）。本編に載せない画像） |
 
 （人物のフォルダは、肖像画がそろったものから、順に加えます）
 
